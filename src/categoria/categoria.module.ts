@@ -8,6 +8,7 @@ import { Categoria } from './entities/categoria.entity';
   imports: [TypeOrmModule.forFeature([Categoria])],
   controllers: [CategoriaController],
   providers: [CategoriaService],
-  exports: [TypeOrmModule] // Importante para usar no Produto depois
+  // Adicione o CategoriaService no array de exports abaixo:
+  exports: [TypeOrmModule, CategoriaService]
 })
 export class CategoriaModule { }

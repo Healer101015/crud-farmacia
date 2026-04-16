@@ -10,7 +10,7 @@ import { ProdutoModule } from './produto/produto.module';
       host: 'localhost',
       port: 3306,
       username: 'root', // seu usuário do mysql
-      password: 'root', // sua senha do mysql
+      password: 'JOAO@123', // sua senha do mysql
       database: 'db_farmacia', // crie este banco no seu MySQL
       entities: [__dirname + '/**/*.entity{.ts,.js}'],
       synchronize: true, // Auto-cria as tabelas (apenas para dev)

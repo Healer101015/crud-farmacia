@@ -1,18 +1,17 @@
 import { Entity, PrimaryGeneratedColumn, Column, OneToMany } from 'typeorm';
-import { Produto } from '../../produto/entities/produto.entity'; // Importe Produto
+import { Produto } from '../../produto/entities/produto.entity';
 
 @Entity({ name: 'tb_categorias' })
 export class Categoria {
     @PrimaryGeneratedColumn()
-    id: number;
+    id!: number; // <-- Adicionado o '!'
 
     @Column({ length: 100, nullable: false })
-    nome: string;
+    nome!: string; // <-- Adicionado o '!'
 
     @Column({ length: 255, nullable: false })
-    descricao: string;
+    descricao!: string; // <-- Adicionado o '!'
 
-    // Relacionamento 1:N
     @OneToMany(() => Produto, (produto) => produto.categoria)
-    produto: Produto[];
+    produto!: Produto[]; // <-- Adicionado o '!'
 }
